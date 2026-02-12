@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1",
+    "name": "Café du Marché",
+    "category": "cafe",
+    "rating": 4.5,
+    "shortDescription": "Un café chaleureux au cœur du marché, idéal pour un brunch dominical.",
+    "imageUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400",
+    "location": "Place du Marché, 1003 Lausanne"
+  },
+  {
+    "id": "2",
+    "name": "Parc de Mon-Repos",
+    "category": "park",
+    "rating": 4.8,
+    "shortDescription": "Un parc verdoyant avec une vue magnifique sur le lac Léman.",
+    "imageUrl": "https://images.unsplash.com/photo-1585938389612-a552a28d6914?w=400",
+    "location": "Avenue de Mon-Repos, 1005 Lausanne"
+  },
+  {
+    "id": "3",
+    "name": "Restaurant Le Lacustre",
+    "category": "restaurant",
+    "rating": 3.9,
+    "shortDescription": "Cuisine locale avec terrasse sur le lac. Spécialités de poisson.",
+    "imageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400",
+    "location": "Quai de Belgique, 1007 Lausanne"
+  },
+  {
+    "id": "4",
+    "name": "Point de vue Sauvabelin",
+    "category": "photo",
+    "rating": 4.9,
+    "shortDescription": "Tour en bois offrant une vue panoramique sur la ville et les Alpes.",
+    "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400",
+    "location": "Forêt de Sauvabelin, 1018 Lausanne"
+  },
+  {
+    "id": "5",
+    "name": "Blackbird Coffee",
+    "category": "cafe",
+    "rating": 4.2,
+    "shortDescription": "Café de spécialité torréfié sur place. Ambiance hipster.",
+    "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400",
+    "location": "Rue de Bourg 12, 1003 Lausanne"
+  },
+  {
+    "id": "6",
+    "name": "Jardin Botanique",
+    "category": "park",
+    "rating": 4.6,
+    "shortDescription": "Collection de plantes du monde entier dans un cadre paisible.",
+    "imageUrl": "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=400",
+    "location": "Avenue de Cour 14, 1007 Lausanne"
+  },
+  {
+    "id": "7",
+    "name": "Trattoria Roma",
+    "category": "restaurant",
+    "rating": 4.1,
+    "shortDescription": "Authentique cuisine italienne. Pizzas au feu de bois.",
+    "imageUrl": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400",
+    "location": "Rue Caroline 5, 1003 Lausanne"
+  },
+  {
+    "id": "8",
+    "name": "Esplanade de Montbenon",
+    "category": "photo",
+    "rating": 4.7,
+    "shortDescription": "Esplanade avec vue imprenable sur le lac et les montagnes.",
+    "imageUrl": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=400",
+    "location": "Allée Ernest-Ansermet, 1003 Lausanne"
+  },
+  {
+    "id": "9",
+    "name": "Holy Cow! Gourmet Burger",
+    "category": "restaurant",
+    "rating": 3.8,
+    "shortDescription": "Burgers gourmets avec viande suisse de qualité.",
+    "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+    "location": "Rue des Terreaux 10, 1003 Lausanne"
+  },
+  {
+    "id": "10",
+    "name": "Parc de l'Hermitage",
+    "category": "park",
+    "rating": 4.4,
+    "shortDescription": "Parc historique abritant la Fondation de l'Hermitage.",
+    "imageUrl": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=400",
+    "location": "Route du Signal 2, 1018 Lausanne"
+  }
+]

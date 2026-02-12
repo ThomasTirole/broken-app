@@ -1,6 +1,18 @@
-describe('My First Test', () => {
-  it('Visits the app root url', () => {
+describe('SpotFinder App', () => {
+  it('Visits the app and shows browse page', () => {
     cy.visit('/')
-    cy.contains('ion-content', 'Tab 1 page')
+    cy.contains('ion-title', 'SpotFinder')
+  })
+
+  it('Can navigate to favorites tab', () => {
+    cy.visit('/')
+    cy.contains('ion-tab-button', 'Favoris').click()
+    cy.contains('ion-title', 'Mes Favoris')
+  })
+
+  it('Can navigate to about tab', () => {
+    cy.visit('/')
+    cy.contains('ion-tab-button', 'À propos').click()
+    cy.contains('ion-title', 'À propos')
   })
 })

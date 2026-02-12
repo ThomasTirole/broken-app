@@ -1,10 +1,21 @@
-import { mount } from '@vue/test-utils'
-import Tab1Page from '@/views/Tab1Page.vue'
 import { describe, expect, test } from 'vitest'
+import { useSpotsStore } from '@/stores/spots'
+import { setActivePinia, createPinia } from 'pinia'
 
-describe('Tab1Page.vue', () => {
-  test('renders tab 1 Tab1Page', () => {
-    const wrapper = mount(Tab1Page)
-    expect(wrapper.text()).toMatch('Tab 1 page')
+describe('SpotsStore', () => {
+  test('loads spots from JSON data', () => {
+    setActivePinia(createPinia())
+    const store = useSpotsStore()
+    expect(store.spots.length).toBeGreaterThan(0)
+  })
+
+  test('can toggle favorites', () => {
+    setActivePinia(createPinia())
+    const store = useSpotsStore()
+    const spotId = store.spots[0].id
+
+    expect(store.isFavorite(spotId)).toBe(false)
+    store.toggleFavorite(spotId)
+    expect(store.isFavorite(spotId)).toBe(true)
   })
 })
